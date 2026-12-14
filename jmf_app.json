@@ -17,19 +17,6 @@
 
       ],
       "shouldNotify" : false,
-      "jamfProID" : 37,
-      "name" : "Automator",
-      "process" : "Automator",
-      "message" : "",
-      "shouldDelete" : false,
-      "shouldKill" : true,
-      "exactMatch" : true
-    },
-    {
-      "whitelistedUsers" : [
-
-      ],
-      "shouldNotify" : false,
       "jamfProID" : 119,
       "name" : "Basketball Simulator",
       "process" : "Basketball Simulator.app",
@@ -269,19 +256,6 @@
       "process" : "Install macOS High Sierra.app",
       "message" : "Deleting macOS High Sierra",
       "shouldDelete" : true,
-      "shouldKill" : true,
-      "exactMatch" : true
-    },
-    {
-      "whitelistedUsers" : [
-
-      ],
-      "shouldNotify" : false,
-      "jamfProID" : 7,
-      "name" : "Disable iMessage",
-      "process" : "Messages",
-      "message" : "iMessage Not Allowed",
-      "shouldDelete" : false,
       "shouldKill" : true,
       "exactMatch" : true
     },
@@ -557,19 +531,6 @@
       "shouldDelete" : false,
       "shouldKill" : true,
       "exactMatch" : false
-    },
-    {
-      "whitelistedUsers" : [
-
-      ],
-      "shouldNotify" : false,
-      "jamfProID" : 64,
-      "name" : "Messenger",
-      "process" : "Messenger",
-      "message" : "Messenger Not Allowed",
-      "shouldDelete" : true,
-      "shouldKill" : true,
-      "exactMatch" : true
     },
     {
       "whitelistedUsers" : [
@@ -905,19 +866,6 @@
       "name" : "Telegram",
       "process" : "Telegram",
       "message" : "Telegram Not allowed",
-      "shouldDelete" : true,
-      "shouldKill" : true,
-      "exactMatch" : true
-    },
-    {
-      "whitelistedUsers" : [
-
-      ],
-      "shouldNotify" : false,
-      "jamfProID" : 41,
-      "name" : "Terminal",
-      "process" : "Terminal.app  iTerm.app  Terminal bash zsh, Terminal",
-      "message" : "",
       "shouldDelete" : true,
       "shouldKill" : true,
       "exactMatch" : true
